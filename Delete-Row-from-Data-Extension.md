@@ -1,4 +1,4 @@
-<script runat="server">
+`<script runat="server">
 Platform.Load("Core", "1.1.1");
 
 function retrieveDERows(deCustKey, reqID, filter) {
@@ -52,4 +52,4 @@ try {
 } catch (e) {
  Write('\nException: ' + Stringify(e));
 }
-</script>
+</script>`
